@@ -4,7 +4,11 @@ A product-design and engineering exploration by **Denny Satria** ([@kypmee-tech]
 
 > This public repository is a deliberately reduced reproduction: original integration logic, a synthetic catalogue, tests and design/technical feedback. The study's theme source, catalogue dataset, standalone product assets, credentials and access settings are not included. The motion demo is a user-approved visual walkthrough using the actual storefront UI, with third-party product imagery credited in the video. The standalone fixture is not a store and sells nothing.
 
-![Illustrative synthetic demo layout](docs/demo-layout.svg)
+
+
+https://github.com/user-attachments/assets/af90154d-7334-402f-9586-05e150a99ca2
+
+
 
 ## What I built
 
