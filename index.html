@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Tarrow — synthetic demo</title><link rel="stylesheet" href="./demo/style.css"></head>
+<body><main><header><p class="eyebrow">TARROW / AI CONNECT</p><h1>Find the right bag.</h1><p class="intro">An independent, read-only integration study. Every product below is fictional and not for sale.</p></header>
+<section class="panel" aria-labelledby="heading"><h2 id="heading">Catalogue check</h2><p>Run the same tool functions that AI Connect uses, without an AI account or cost.</p>
+<form id="fit"><label for="size">Minimum laptop size (inches)</label><input id="size" type="number" min="10" max="20" step=".5" value="16" required><button>Find backpacks</button></form><div id="results" aria-live="polite"></div></section>
+<section class="panel" aria-labelledby="chatheading"><h2 id="chatheading">Ask Tarrow</h2><p>Optional live AI Connect chat, using only the same synthetic data. Use your own public site key for localhost if you want free-answer access, or connect your own supported AI account. No key is bundled or persisted.</p>
+<label for="key">Optional public TensorPass site key</label><input id="key" placeholder="Your public site key" autocomplete="off" spellcheck="false"><button id="open" type="button">Open AI chat</button><p id="status" role="status"></p>
+<aiconnect-chat id="chat" variant="popup" hide-launcher heading="Ask Tarrow" intro="Synthetic catalogue only" placeholder="Ask about laptop fit or price" suggestions='["Which backpacks fit a 16-inch laptop?","Show me black backpacks under USD 250"]' tool-images="false"></aiconnect-chat></section>
+<footer>Fixture values are examples, not real inventory. No buying, customer records, payments, or external product images.</footer></main>
+<script type="module" src="./demo/main.mjs"></script></body></html>

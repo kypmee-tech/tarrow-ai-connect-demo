@@ -1,0 +1,13 @@
+{
+  "name": "tarrow-ai-connect-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/catalogue.test.mjs",
+    "start": "python3 -m http.server 8080"
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect-elements": "0.1.27"
+  }
+}

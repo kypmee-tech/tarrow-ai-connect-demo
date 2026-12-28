@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "currency": "USD",
+  "page": 1,
+  "pages": 1,
+  "products": [
+    {
+      "handle": "atlas-18",
+      "title": "Atlas 18 Backpack",
+      "family": "Atlas 18 Backpack",
+      "url": "/products/atlas-18",
+      "category": "Backpack",
+      "color": [
+        "Navy"
+      ],
+      "colorName": "Navy",
+      "material": "Recycled textile (synthetic)",
+      "features": [
+        "Laptop compartment"
+      ],
+      "stay": "Day trip",
+      "size": "Medium",
+      "collection": "Bags",
+      "description": "Fictional test item",
+      "fits": "Fits a 16-inch laptop.",
+      "perfectFor": "Fits a 16-inch laptop.",
+      "weight": "1 kg (fixture)",
+      "price": 189,
+      "available": false,
+      "forSale": false,
+      "variants": [
+        {
+          "title": "Navy",
+          "price": 189,
+          "available": false,
+          "url": "/products/atlas-18?variant=1"
+        }
+      ]
+    },
+    {
+      "handle": "ridge-20",
+      "title": "Ridge 20 Backpack",
+      "family": "Ridge 20 Backpack",
+      "url": "/products/ridge-20",
+      "category": "Backpack",
+      "color": [
+        "Black"
+      ],
+      "colorName": "Black",
+      "material": "Recycled textile (synthetic)",
+      "features": [
+        "Laptop compartment"
+      ],
+      "stay": "Day trip",
+      "size": "Medium",
+      "collection": "Bags",
+      "description": "Fictional test item",
+      "fits": "Fits a 16-inch laptop.",
+      "perfectFor": "Fits a 16-inch laptop.",
+      "weight": "1 kg (fixture)",
+      "price": 249,
+      "available": false,
+      "forSale": false,
+      "variants": [
+        {
+          "title": "Black",
+          "price": 249,
+          "available": false,
+          "url": "/products/ridge-20?variant=1"
+        }
+      ]
+    },
+    {
+      "handle": "trail-16",
+      "title": "Trail 16 Backpack",
+      "family": "Trail 16 Backpack",
+      "url": "/products/trail-16",
+      "category": "Backpack",
+      "color": [
+        "Green"
+      ],
+      "colorName": "Green",
+      "material": "Recycled textile (synthetic)",
+      "features": [
+        "Laptop compartment"
+      ],
+      "stay": "Day trip",
+      "size": "Medium",
+      "collection": "Bags",
+      "description": "Fictional test item",
+      "fits": "Fits a 13-inch laptop.",
+      "perfectFor": "Fits a 13-inch laptop.",
+      "weight": "1 kg (fixture)",
+      "price": 129,
+      "available": false,
+      "forSale": false,
+      "variants": [
+        {
+          "title": "Green",
+          "price": 129,
+          "available": false,
+          "url": "/products/trail-16?variant=1"
+        }
+      ]
+    },
+    {
+      "handle": "cove-tote",
+      "title": "Cove Tote",
+      "family": "Cove Tote",
+      "url": "/products/cove-tote",
+      "category": "Tote",
+      "color": [
+        "Cream"
+      ],
+      "colorName": "Cream",
+      "material": "Recycled textile (synthetic)",
+      "features": [],
+      "stay": "Day trip",
+      "size": "Medium",
+      "collection": "Bags",
+      "description": "Fictional test item",
+      "fits": "Essentials; laptop fit is unspecified.",
+      "perfectFor": "Essentials; laptop fit is unspecified.",
+      "weight": "1 kg (fixture)",
+      "price": 99,
+      "available": false,
+      "forSale": false,
+      "variants": [
+        {
+          "title": "Cream",
+          "price": 99,
+          "available": false,
+          "url": "/products/cove-tote?variant=1"
+        }
+      ]
+    },
+    {
+      "handle": "orbit-carry-on",
+      "title": "Orbit Carry On",
+      "family": "Orbit Carry On",
+      "url": "/products/orbit-carry-on",
+      "category": "Carry On Luggage",
+      "color": [
+        "Green"
+      ],
+      "colorName": "Green",
+      "material": "Recycled textile (synthetic)",
+      "features": [
+        "Spinner wheels"
+      ],
+      "stay": "Day trip",
+      "size": "Medium",
+      "collection": "Luggage",
+      "description": "Fictional test item",
+      "fits": "Cabin travel; laptop fit is unspecified.",
+      "perfectFor": "Cabin travel; laptop fit is unspecified.",
+      "weight": "1 kg (fixture)",
+      "price": 279,
+      "available": false,
+      "forSale": false,
+      "variants": [
+        {
+          "title": "Green",
+          "price": 279,
+          "available": false,
+          "url": "/products/orbit-carry-on?variant=1"
+        }
+      ]
+    }
+  ]
+}
