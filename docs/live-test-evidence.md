@@ -4,6 +4,8 @@
 
 The following transcript is a textual record of a new live session, not a simulated conversation or a screenshot. Store access remains restricted. No storefront imagery, theme source, access credentials, or private customer data are included.
 
+[Watch the 34-second text walkthrough](Ask-Tarrow-Verified-Run.mp4). It presents the observed input, tool calls, and response without recording or reproducing the private storefront visuals.
+
 ## Question
 
 > Which backpacks fit a 16-inch laptop? Please give only the product names and prices, without links or images.
