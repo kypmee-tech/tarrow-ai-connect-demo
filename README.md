@@ -2,7 +2,7 @@
 
 A product-design and engineering exploration by **Denny Satria** ([@kypmee-tech](https://github.com/kypmee-tech)). Ask Tarrow helps shoppers choose travel bags by practical constraints such as laptop fit, colour and budget. I integrated TensorPass AI Connect with a private Shopify study storefront instead of creating a standalone generic chatbot.
 
-> This public repository is a deliberately reduced reproduction: original integration logic, a synthetic catalogue, tests and design/technical feedback. The production study's theme, catalogue, branded media, credentials and access settings are not included. The standalone fixture is not a store and sells nothing.
+> This public repository is a deliberately reduced reproduction: original integration logic, a synthetic catalogue, tests and design/technical feedback. The study's theme source, catalogue dataset, standalone product assets, credentials and access settings are not included. The motion demo is a user-approved visual walkthrough using the actual storefront UI, with third-party product imagery credited in the video. The standalone fixture is not a store and sells nothing.
 
 ![Illustrative synthetic demo layout](docs/demo-layout.svg)
 
@@ -45,11 +45,13 @@ npm install
 npm start
 ```
 
-Open http://localhost:8080. The catalogue preview works without an account. For live chat, use the documented [AI Connect site-key setup](https://tensorpass.app/docs/quickstart/site-key) for your own domain or localhost and/or a supported AI account. A public site key can be entered at runtime; no key is stored by the sample. The live generated-answer path depends on the reviewer’s connection or entitlement. No credential or branded product assets are bundled.
+Open http://localhost:8080. The catalogue preview works without an account. For live chat, use the documented [AI Connect site-key setup](https://tensorpass.app/docs/quickstart/site-key) for your own domain or localhost and/or a supported AI account. A public site key can be entered at runtime; no key is stored by the sample. The live generated-answer path depends on the reviewer’s connection or entitlement. No credential or standalone branded product assets are bundled with the runnable fixture.
 
 ## Evidence and limitations
 
-**[Watch the 34-second verified-run walkthrough (MP4)](docs/Ask-Tarrow-Verified-Run.mp4)** · **[Live AI Connect session transcript (28 December 2026)](docs/live-test-evidence.md)** — actual query, four completed tool calls and the generated catalogue-grounded answer. This textual record lets reviewers inspect the successful run without unlocking the storefront.
+**[Watch the 35-second Ask Tarrow product motion demo (MP4)](docs/Ask-Tarrow-AI-Connect-Motion-Demo.mp4)** · **[Live AI Connect session transcript (28 December 2026)](docs/live-test-evidence.md)**
+
+The film uses the actual storefront UI and a clearly labelled replay of the verified AI Connect session, including the question, four completed tool calls, three recommendations and matching catalogue prices. It is not a new live screen recording. The private storefront remains password-protected; a live walkthrough is available on request. Product imagery is credited to ITO; no product assets or theme source are distributed separately. The earlier text-only walkthrough is superseded.
 
 | Check | Result |
 |---|---|
