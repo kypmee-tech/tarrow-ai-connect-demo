@@ -49,6 +49,8 @@ Open http://localhost:8080. The catalogue preview works without an account. For 
 
 ## Evidence and limitations
 
+**[Verified live AI Connect session (28 December 2026)](docs/live-test-evidence.md)** — actual query, four completed tool calls and the generated catalogue-grounded answer. This textual record lets reviewers inspect the successful run without unlocking the storefront.
+
 | Check | Result |
 |---|---|
 | Original study catalogue integration | 37 active products, 166 variants; all non-selling |
